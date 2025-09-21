@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riwaj | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <header id="header">
+    <div class="container">
+      <nav>
+        <h1><span>R</span>IWAJ</h1>
+        <button class="menu-toggle" id="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul id="nav-links">
+          <li><a href="#Home">Home</a></li>
+          <li><a href="#About">About</a></li>
+          <li><a href="#Experience">Experience</a></li>
+          <li><a href="#Projects">Projects</a></li>
+          <li><a href="#Contact">Contact Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section id="Home">
+    <div class="container home-content">
+      <div class="text">
+        <h2>Hi, I'm <span>Riwaj </span>Shrestha</h2>
+        <p>Software Engineer</p>
+        <p class="animated-text" id="animated-text">JAVA/ANGULAR/AWS</p>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/riwaj-shrestha-2410611a2" target="_blank" class="btn linkedin">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="https://github.com/riwaj666" target="_blank" class="btn github">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <a href="assests/resume.pdf" download="Riwaj_Shrestha_Resume.pdf" target="_blank" class="btn resume">
+            <i class="fas fa-file-alt"></i> Resume
+          </a>
+        </div>
+        <div class="info-boxes">
+          <div class="box">2+ Years Experience</div>
+          <div class="box">5+ Projects Completed</div>
+        </div>
+      </div>
+      <div class="image">
+        <img src="images/riwaj.jpeg" alt="Profile Picture" class="profile-pic" />
+      </div>
+    </div>
+  </section>
+  <section id="About" data-scroll>
+    <div class="container about-content">
+      <div class="aboutme">
+        <h1><b>About me</b></h1>
+        <p>
+          Hi, I’m Riwaj Shrestha, a Full-Stack Software Engineer with 2+ years of experience developing scalable
+          healthcare applications. I specialize in Java (Spring Boot) for backend microservices, building REST APIs, and
+          creating responsive frontends with Angular, JavaScript, and HTML/CSS. I also have experience in ETL pipelines
+          and big data processing using Apache Spark, Hive, Hadoop, and PostgreSQL.
+
+          I’m passionate about cloud-native development, with hands-on expertise in AWS, Docker, Kubernetes, and CI/CD
+          pipelines. Currently, I’m expanding into AI and Reinforcement Learning, with projects like glaucoma detection
+          using deep learning and device placement optimization for neural network training using RL. I thrive in Agile
+          teams, collaborating via Git, and delivering robust, maintainable, and production-ready software.
+        </p>
+      </div>
+      <div>
+        <div class="tab-titles">
+          <h3 class="tab-links active" data-tab="education">Education</h3>
+          <h3 class="tab-links" data-tab="technical-expertise">Technical Expertise</h3>
+        </div>
+        <div class="tab-content">
+          <div id="education" class="tab-panel active">
+            <div class="education-card">
+              <div class="education-logo">
+                <img src="images/utsalogo.png" alt="UTSA Logo" class="utsa-logo">
+              </div>
+              <div class="education-text">
+                <h4>Master’s in Computer Engineering</h4>
+                <p><strong>University of Texas at San Antonio (UTSA)</strong></p>
+                <p>2024 – 2025</p>
+                <p>Focus: Cloud Computing, Distributed Systems, Machine Learning</p>
+              </div>
+            </div>
+
+            <div class="education-card">
+              <div class="education-logo">
+                <img src="images/ramaiah.jpg" alt="ramaiah Logo" class="utsa-logo">
+              </div>
+              <div class="education-text">
+                <h4>Bachelor’s in Computer Science</h4>
+                <p><strong>Ramaiah Institute of Technology</strong></p>
+                <p>2018 – 2022</p>
+                <p>Graduated with Honors, GPA: 3.88</p>
+              </div>
+
+            </div>
+          </div>
+
+          <div id="technical-expertise" class="tab-panel">
+            <div class="tech-cards-container">
+              <div class="tech-card">
+                <h4>Programming Languages & Frameworks</h4>
+                <ul class="tech-list">
+                  <li><i class="fab fa-java"></i> Java (Spring Boot)</li>
+                  <li><i class="fab fa-angular"></i> Angular</li>
+                  <li><i class="fas fa-code"></i> RESTful API Development</li>
+                  <li><i class="fab fa-js-square"></i> JavaScript</li>
+                  <li><i class="fas fa-file-code"></i> HTML/CSS</li>
+                  <li><i class="fas fa-code"></i> C++</li>
+                </ul>
+              </div>
+
+              <div class="tech-card">
+                <h4>Machine Learning & Data Science</h4>
+                <ul class="tech-list">
+                  <li><i class="fab fa-python"></i> PyTorch</li>
+                  <li><i class="fab fa-python"></i> TensorFlow / Keras</li>
+                  <li><i class="fab fa-python"></i> Pandas</li>
+                  <li><i class="fab fa-python"></i> NumPy</li>
+                  <li><i class="fab fa-python"></i> Scikit-learn</li>
+                </ul>
+              </div>
+
+              <div class="tech-card">
+                <h4>Cloud & DevOps</h4>
+                <ul class="tech-list">
+                  <li><i class="fab fa-aws"></i> AWS (EC2, S3, RDS)</li>
+                  <li><i class="fab fa-docker"></i> Docker</li>
+                  <li><i class="fas fa-cubes"></i> Kubernetes</li>
+                </ul>
+              </div>
+
+              <div class="tech-card">
+                <h4>Software Practices & Tools</h4>
+                <ul class="tech-list">
+                  <li><i class="fas fa-network-wired"></i> Microservices Architecture</li>
+                  <li><i class="fas fa-project-diagram"></i> Agile Methodologies</li>
+                  <li><i class="fab fa-git-alt"></i> Git Version Control</li>
+                  <li><i class="fas fa-sync-alt"></i> CI/CD Pipelines</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <section id="Experience" data-scroll>
+    <div class="container experience-content">
+      <h1>Experience</h1>
+      <div class="timeline">
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="experience-card-header" onclick="toggleCard(this)">
+              <div class="header-left">
+                <img src="images/utsalogo.png" alt="UTSA Logo" class="company-logo">
+                <div>
+                  <h4>Graduate Teaching Assistant</h4>
+                  <p class="date">Jan 2024 – May 2024 | University of Texas at San Antonio</p>
+                </div>
+              </div>
+              <span class="toggle-icon">+</span>
+            </div>
+            <div class="experience-card-content">
+              <ul>
+                <li>Assisted in conducting lab sessions, grading assignments, and holding office hours.</li>
+                <li>Provided support to students by explaining fundamental concepts in electrical and computer
+                  engineering.</li>
+                <li>Helped develop course materials and guided students in hands-on experiments.</li>
+                <li>Evaluated student progress and provided feedback to improve understanding.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="experience-card-header" onclick="toggleCard(this)">
+              <div class="header-left">
+                <img src="images/cotiviti.png" alt="UTSA Logo" class="company-logo">
+                <div>
+                  <h4>Software Engineer</h4>
+                  <p class="date">Jan 2022 – Dec 2024 | Cotiviti Nepal</p>
+                </div>
+              </div>
+              <span class="toggle-icon">+</span>
+            </div>
+            <div class="experience-card-content">
+              <ul>
+
+                <ul>
+                  <li>
+                    Developed and integrated a reporting microservice using 
+                    <span>Spring Boot</span> and <span>Angular</span> within a 
+                    <span>Netflix OSS environment (Zuul & Eureka)</span> to monitor data pipelines 
+                    for data warehouse ingestion, improving system performance and scalability.
+                  </li>
+                  <li>
+                    Refactored and debugged legacy front-end applications with 
+                    <span>Angular</span>, leveraging <span>Material UI</span> and <span>PrimeNG</span> 
+                    to enhance user interfaces and maintainability.
+                  </li>
+                  <li>
+                    Designed and implemented ETL processes on <span>Hadoop infrastructure</span> 
+                    to transform and process large-scale health insurance data pipelines.
+                  </li>
+                  <li>
+                    Led Agile development in a <span>Scrum environment</span>, collaborating 
+                    with cross-functional teams to accelerate iterations, improve processes, and deliver high-quality software.
+                  </li>
+                  <li>
+                    Streamlined onboarding for new team members, providing guidance on 
+                    <span>pipeline architecture and best practices</span> to speed up integration and collaboration.
+                  </li>
+                </ul>
+                
+              </ul>
+
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <section id="Projects" data-scroll>
+    <div class="container project-content">
+      <h1>PROJECTS</h1>
+      <div class="project-cards-container">
+
+        <!-- Project 1 -->
+        <div class="project-card">
+          <h4>Glaucoma Detection using CNN (ACRIMA Dataset)</h4>
+          <p>Developed a Convolutional Neural Network to classify retinal fundus images as glaucoma or normal.
+            Achieved 74.55% validation accuracy after training on 563 images.
+            Applied data augmentation and saved the trained model for inference.</p>
+          <ul class="tech-list">
+            <li><i class="fab fa-python"></i> Python</li>
+            <li><i class="fas fa-brain"></i> Deep Learning / CNN</li>
+            <li><i class="fas fa-chart-line"></i> Data Science</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/riwaj666/Detection-of-Glaucoma" target="_blank"><i class="fab fa-github"></i>
+              GitHub</a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <h4>BERT Spam Classifier</h4>
+          <p>Fine-tuned a BERT model to classify SMS messages as spam or ham.
+            Achieved 99.46% accuracy and 0.98 F1-score on the test set.
+            Saved model and tokenizer for future inference and deployment.</p>
+          <ul class="tech-list">
+            <li><i class="fab fa-python"></i> Python</li>
+            <li><i class="fas fa-robot"></i> PyTorch</li>
+            <li><i class="fas fa-brain"></i> NLP / Transformers</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/riwaj666/BERT" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <h4>Stock Market Prediction Web App</h4>
+          <p>Developed a full-stack application for real-time stock prediction using microservices.
+            Deployed with Docker & Kubernetes on AWS.</p>
+          <ul class="tech-list">
+            <li><i class="fab fa-python"></i> Flask</li>
+            <li><i class="fab fa-docker"></i> Docker</li>
+            <li><i class="fas fa-cubes"></i> Kubernetes</li>
+            <li><i class="fas fa-stream"></i> Streamlit</li>
+            <li><i class="fas fa-network-wired"></i> Microservices</li>
+            <li><i class="fab fa-aws"></i> AWS</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/riwaj666/stock-prediction-app" target="_blank"><i class="fab fa-github"></i>
+              GitHub</a>
+            <a href="https://www.youtube.com/watch?v=-VLj8wLlUgU" target="_blank"><i
+                class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--------Contact------->
+  <section id="Contact" data-scroll>
+    <div class="container contact-content">
+      <div class="row">
+        <div class="contact-left">
+          <h2>Get in Touch</h2>
+
+          <p><i class="fa-solid fa-envelope"></i> riwaj666@gmail.com</p>
+          <p><i class="fa-solid fa-phone-volume"></i> +1 2107393857</p>
+        </div>
+        <div class="contact-right">
+          <h1>Contact Me</h1>
+          <form id="contact-form">
+            <input type="text" id="name" name="Name" placeholder="Your Name" required>
+            <input type="email" id="email" name="Email" placeholder="Your Email" required>
+            <textarea id="message" name="Message" rows="6" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn submit">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="footer-container">
+        <p>&copy; 2025 Riwaj Shrestha. All Rights Reserved.</p>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/riwaj-shrestha-2410611a2" class="linkedin" target="_blank"><i
+              class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/riwaj666" class="github" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="mailto:riwaj666@gmail.com" class="email"><i class="fa-solid fa-envelope" target="_blank"></i></a>
+        </div>
+      </div>
+    </footer>
+  </section>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="scripts.js"></script>
+
+
+</body>
+
+</html>

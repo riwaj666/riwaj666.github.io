@@ -1,0 +1,56 @@
+<div class="timeline">
+  
+        <!-- Graduate Teaching Assistant -->
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="experience-card">
+            <div class="experience-card-header" onclick="toggleCard(this)">
+              <div class="header-left">
+                <img src="utsa-logo.png" alt="UTSA Logo" class="company-logo">
+                <div>
+                  <h4>Graduate Teaching Assistant</h4>
+                  <p class="date">Jan 2024 – May 2024 | University of Texas at San Antonio</p>
+                </div>
+              </div>
+              <span class="toggle-icon">+</span>
+            </div>
+            <div class="experience-card-content">
+              <ul>
+                <li>Assisted in conducting lab sessions, grading assignments, and holding office hours.</li>
+                <li>Provided support to students by explaining fundamental concepts in electrical and computer engineering.</li>
+                <li>Helped develop course materials and guided students in hands-on experiments.</li>
+                <li>Evaluated student progress and provided feedback to improve understanding.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Software Engineer -->
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="experience-card">
+            <div class="experience-card-header" onclick="toggleCard(this)">
+              <div class="header-left">
+                <img src="cotiviti-logo.png" alt="Cotiviti Logo" class="company-logo">
+                <div>
+                  <h4>Software Engineer</h4>
+                  <p class="date">Jan 2022 – Dec 2024 | Cotiviti Nepal</p>
+                </div>
+              </div>
+              <span class="toggle-icon">+</span>
+            </div>
+            <div class="experience-card-content">
+              <ul>
+                <li>Developed and integrated a reporting microservice using Spring Boot and Angular into an existing Netflix OSS architecture environment (Zuul and Eureka) to monitor data pipelines for data warehouse ingestion, enhancing system performance and scalability.</li>
+                <li>Refactored and debugged legacy front-end applications using Angular, incorporating Material UI and PrimeNG libraries to enhance user interfaces and ensure code maintainability.</li>
+                <li>Worked on Hadoop infrastructure to design and implement ETL processes and big data transformation pipelines for health insurance data.</li>
+                <li>Led agile development in a Scrum environment, collaborating with cross-functional teams to foster continuous improvement, rapid iterations, and high-quality software delivery.</li>
+                <li>Streamlined onboarding for new team members, providing guidance on pipeline architecture and best practices to accelerate integration and collaboration.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
